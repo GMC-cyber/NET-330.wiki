@@ -24,7 +24,7 @@ to add a network to advertise
 network [NETWORK_ADDRESS] mask [subnet-mask]
 ```
 
-to add add ospf table to bgp table
+to add add ospf table to the bgp table
 
 ```
 redistribute ospf 1 
